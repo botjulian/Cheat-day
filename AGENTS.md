@@ -40,4 +40,5 @@ npm run test:e2e   在手机尺寸里自动点一遍主要流程，要先 npm ru
 
 1. 开工先取 `main` 最新版本，再开自己的分支。
 2. 改完跑一遍上面两种测试，发合并请求，对方看过再并入。
-3. 尽量分开改 `src/pages/` 下不同的文件夹。改 `src/core/` 和 `src/styles/` 之前先说一声。
+3. 合并请求会自动跑规则测试和打包；并进 `main` 后，网页自动发布（`.github/workflows/pages.yml`，要先在仓库设置里打开 GitHub Pages）。
+4. 尽量分开改 `src/pages/` 下不同的文件夹。改 `src/core/` 和 `src/styles/` 之前先说一声。
